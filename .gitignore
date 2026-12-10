@@ -1,0 +1,32 @@
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+
+# NetBeans private configuration
+nbproject/private/
+nbactions-private.xml
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Credentials and environment variables
+.env
+.env.*
+*.key
+
+# Audio files
+*.mp3
+*.wav
+*.flac
